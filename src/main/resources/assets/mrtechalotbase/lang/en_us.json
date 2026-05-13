@@ -1,0 +1,13 @@
+{
+  "itemGroup.mrtechalotbase": "Example Mod Tab",
+  "block.mrtechalotbase.example_block": "Example Block",
+  "item.mrtechalotbase.example_item": "Example Item",
+
+  "mrtechalotbase.configuration.title": "MrTechALot Base Configs",
+  "mrtechalotbase.configuration.section.mrtechalotbase.common.toml": "MrTechALot Base Configs",
+  "mrtechalotbase.configuration.section.mrtechalotbase.common.toml.title": "MrTechALot Base Configs",
+  "mrtechalotbase.configuration.items": "Item List",
+  "mrtechalotbase.configuration.logDirtBlock": "Log Dirt Block",
+  "mrtechalotbase.configuration.magicNumberIntroduction": "Magic Number Text",
+  "mrtechalotbase.configuration.magicNumber": "Magic Number"
+}
