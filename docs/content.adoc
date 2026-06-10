@@ -1,6 +1,28 @@
 = content
 :toc:
 
-== Blocks
+== To Be Done
 
-== Items
+[cols="1, 1"]
+|===
+| Block | Plan
+|===
+
+[cols="1, 1"]
+|===
+| Item | Plan
+|===
+
+== Implemented
+
+[cols="1, 1, 1"]
+|===
+| Block | Description | Image
+|===
+
+[cols="1, 1, 1"]
+|===
+| Item | Description | Image
+|===
+
+
