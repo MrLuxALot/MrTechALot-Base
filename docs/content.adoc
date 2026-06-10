@@ -6,11 +6,14 @@
 [cols="1, 1"]
 |===
 | Block | Plan
+| Block of Steel | Should have a steel texture and behave like block of iron
 |===
 
 [cols="1, 1"]
 |===
 | Item | Plan
+| Steel Ingot | Should have a steel texture and behave like iron
+| Steel Nugget | Should have a steel texture and behave like iron nugget
 |===
 
 == Implemented
