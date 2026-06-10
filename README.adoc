@@ -1,0 +1,14 @@
+= MrTechALot-Base
+:toc:
+
+== Description
+
+This is the first mod and core mod of all MrTechALot mods. +
+The content of the mods are described in link:docs/content.adoc[here] +
+The changelog can be traced in link:docs/changelog.adoc[here]
+
+== Versioning
+
+This mod is using the link:https://semver.org/[SemVer] schema `MAJOR.MINOR.FIX`
+
+
